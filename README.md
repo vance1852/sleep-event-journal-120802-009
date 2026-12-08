@@ -17,4 +17,6 @@
 ## 端点观测
 `sh lab/endpoint.sh awake` 和 `sh lab/endpoint.sh stopped` 启动独立端点，生成 `out/endpoint.vcd`。装置输入由台架发生器提供。
 
+资源检查采用 Yosys iCE40 映射，顶层最多 8 个 SB_RAM40_4K、2200 个 SB_LUT4。
+
 扩展控制位与同名的 `*-control.csv` 使用相同的拍号。位 10 为领取租约。位 11 为确认租约。
