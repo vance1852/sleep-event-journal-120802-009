@@ -20,3 +20,6 @@
 资源检查采用 Yosys iCE40 映射，顶层最多 8 个 SB_RAM40_4K、2200 个 SB_LUT4。
 
 扩展控制位与同名的 `*-control.csv` 使用相同的拍号。位 10 为领取租约。位 11 为确认租约。
+
+## 容器入口
+在项目目录运行 `docker build -t verilog-lab .`。镜像包含固定版本的两项 Verilog 工具。`docker run --rm --network none verilog-lab` 执行默认综合，`docker run --rm --network none verilog-lab sh lab/bench.sh sim awake` 回放采样。构建镜像后，默认入口执行采样探针综合。仿真时把默认入口替换为说明中的回放命令。
