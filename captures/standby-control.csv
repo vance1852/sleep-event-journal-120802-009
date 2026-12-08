@@ -1,0 +1,6 @@
+cycle,kind,reader,lease,datum
+111,claim,1,18,100
+128,ack,1,18,1
+606,claim,0,19,15
+619,ack,1,18,1
+623,claim,1,20,3
